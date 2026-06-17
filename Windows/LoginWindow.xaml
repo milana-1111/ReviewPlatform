@@ -1,0 +1,40 @@
+﻿<Window x:Class="ReviewPlatform.Windows.LoginWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:ReviewPlatform.Windows"
+        mc:Ignorable="d"
+        Title="Авторизация" Height="300" Width="450" WindowStartupLocation="CenterScreen">
+    <Grid>
+        <StackPanel Width="250">
+
+            <TextBlock Text="Авторизация"
+                       FontSize="22"
+                       HorizontalAlignment="Center"
+                       Margin="0,20"/>
+
+            <TextBlock Text="Логин"/>
+
+            <TextBox x:Name="txtLogin"
+                     Height="30"
+                     Margin="0,5,0,15"/>
+
+            <TextBlock Text="Пароль"/>
+
+            <PasswordBox x:Name="txtPassword"
+                         Height="30"
+                         Margin="0,5,0,20"/>
+
+            <Button x:Name="btnLogin"
+                    Content="Войти"
+                    Height="35"
+                    Click="btnLogin_Click"/>
+            <Button x:Name="btnRegister"
+                    Content="Регистрация"
+                    Height="35"
+                    Margin="0,10,0,0"
+                    Click="btnRegister_Click"/>
+        </StackPanel>
+    </Grid>
+</Window>
